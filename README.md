@@ -36,4 +36,4 @@ Automate a repetitive product registration task, reducing manual effort and incr
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/natandavinci/automacao-cadastro-produtos.git
+git clone https://github.com/natandavinci/product-registration-automation.git
